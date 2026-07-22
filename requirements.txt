@@ -62,7 +62,7 @@ rinoh-typeface-texgyreheros==0.1.1
 rinoh-typeface-texgyrepagella==0.1.1
 rinohtype==0.5.5
 s3transfer==0.10.2
-setuptools==82.0.1
+setuptools==83.0.0
 six==1.16.0
 snowballstemmer==2.2.0
 sortedcontainers==2.4.0
