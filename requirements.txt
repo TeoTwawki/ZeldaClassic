@@ -16,7 +16,7 @@ charset-normalizer==3.3.2
 click==8.1.7
 colorama==0.4.6
 colorlog==6.8.2
-cryptography==42.0.5
+cryptography==50.0.0
 cutie==0.3.2
 Deprecated==1.2.14
 discord.py==2.7.1
